@@ -42,6 +42,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .hint { color: var(--muted); font-size: .82rem; margin: 0; }
 .card { background: var(--tin); border: 1px solid var(--rim); border-radius: 14px; padding: 20px; }
 .card h2 { font: 700 1.2rem/1.2 var(--display); letter-spacing: .03em; margin: 0 0 12px; }
+.batch-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.batch-heading h2 { margin: 0; }
+.reset-batch { padding: 5px 10px; font-size: .82rem; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 .stack { display: grid; gap: 20px; }
