@@ -47,7 +47,12 @@ export default function Estimator({ brand }: { brand: ReactNode }) {
       </header>
       <main className="layout">
         <section className="card" aria-labelledby="batch-title">
-          <h2 id="batch-title">The batch</h2>
+          <div className="batch-heading">
+            <h2 id="batch-title">The batch</h2>
+            <button className="btn ghost reset-batch" type="button" onClick={() => { setBatch({ ...DEFAULT_BATCH }); setPickup("11:30"); setErrors({}); }}>
+              Reset sample
+            </button>
+          </div>
           <NoteFill aiOn={aiOn} onFill={update} />
           <BatchForm batch={batch} errors={errors} onChange={update} pickup={pickup} onPickup={setPickup} />
         </section>
